@@ -1,1 +1,1 @@
-Welcome to the v2 wiki!
+Bienvenue sur le Wiki de la V2 de Bronycub.org !
