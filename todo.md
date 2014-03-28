@@ -1,4 +1,3 @@
-* Faire le footer, avec la page contact inclu dedans. @Heuzef
 * Finir le formulaire d'event. @Heuzef
 * Créer la page membres. @Lezarius
 * [Faire évoluer les partenariats.](https://github.com/bronycub/v2/wiki/friends) @Heuzef & @Lezarius
