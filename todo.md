@@ -4,3 +4,4 @@
 * Finir de créer tous les membres. @heuzef
 * [Récupérer les comptes Gravatar des 23 membres actuels.](https://github.com/bronycub/v2/wiki/gravatar) @ragator
 * Régler le bug de résolution sur les mobiles (problème avec le menu)
+* Faire un nouveau texte d'accueil plus complet
