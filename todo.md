@@ -1,6 +1,6 @@
 ### A faire pour l'ouverture du site
 
-* Finir le formulaire d'event. @heuzef
+* [Finir le formulaire d'event.](https://github.com/bronycub/v2/wiki/event) @heuzef
 * Finir de créer tous les membres. @heuzef
 * [Récupérer les comptes Gravatar des 23 membres actuels.](https://github.com/bronycub/v2/wiki/gravatar) @ragator
 * Régler le bug de résolution sur les mobiles (problème avec le menu)
